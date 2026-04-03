@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>75 Day Challenge</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="main">
+        <header>
+            <div class="header-icon">🎯</div>
+            <h1>75 Day Challenge</h1>
+            <p class="semi-transparent">Choose your difficulty and select the tasks you want to commit to for the next 75 days.</p>
+            <br>
+        </header>
+
+        <main>
+            <h2>Select Your Mode<h2>
+            <div class="modes">
+                <div class="mode-card" id="softMode">
+                    <div class="mode-icon">🎯</div>
+                    <h3>Soft Mode</h3>
+                    <p>Gradual improvements, sustainable habits</p>
+                </div>
+            
+                <div class="mode-card" id="hardMode">
+                    <div class="mode-icon">🔥</div>
+                    <h3>Hard Mode</h3>
+                    <p>Intense discipline, maximum challenge</p>
+                </div>
+            </div>
+            <h3 class="hidden" id="taskHeading">Select your Tasks</h3>
+            <section class="tasks hidden" id="softTasks">
+                <label>
+                <input type="checkbox" id="soft-water" name="task" value="Drink 3L water">
+                 Drink 2L of water
+                </label>
+                <label>
+                    <input type="checkbox" id="soft-read" name="task" value="read 20 pages">
+                    Read 10 pages
+                </label>
+                
+                <label>
+                    <input type="checkbox" id="soft-walk" name="task" value="10k steps">
+                    Walk 10k steps
+                </label>
+                
+                <label>
+                    <input type="checkbox" id="soft-workout" name="task" value="45 minute workout">
+                    45 minute workout
+                </label>
+
+                <label>
+                    <input type="checkbox" id="soft-diet" name="task" value="Eat Healthy">
+                    Eat healthy(no fast food)
+                </label>
+                <label>
+                    <input type="checkbox" id="limit-alc" name="task" value="Limit alcohol">
+                    Limit alcohol intake (only on special occasions)
+                </label>
+                
+            </section>
+
+            <section class="tasks hidden" id="hardTasks">
+                <label>
+                    <input type="checkbox" id="hard-read" name="task" value="Read 10 pages">
+                    Read 10 pages
+                </label>
+                
+                <label>
+                    <input type="checkbox" id="hard-water" name="task" value="Drink a gallon">
+                    Drink a gallon of water
+                </label>
+                <label>
+                    <input type="checkbox" id="hard-workout" name="task" value="x2 45 minute workouts">
+                    x2 45 minute workouts(1 indoor, 1 outdoor)
+                </label>
+                <label>
+                    <input type="checkbox" id="hard-alc-limit" name="task" value="No alcohol">
+                    no alcohol
+                </label>
+                <label>
+                    <input type="checkbox" id="hard-photo" name="task" value="Take a progress photo">
+                    Take a progress photo
+                </label>
+                <label>
+                    <input type="checkbox" id="hard-diet" name="strict diet">
+                    Follow a strict diet
+                </label>
+            </section>
+            <button id="startChallenge" class="hidden">Start my 75-Day Challenge</button>
+        </main>
+
+        <footer>
+        </footer>
+        </div>
+        <script src="js/setup.js"></script>
+    </body>
+</html>
